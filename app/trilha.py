@@ -150,10 +150,10 @@ class RepositorioTrilha:
     async def registrar(
         self, pedido_id: str, etapa: str, detalhe: Any = None
     ) -> dict[str, Any]:
-        horario = agora_iso()
         detalhe_limpo = para_json(detalhe if detalhe is not None else {})
         conn = await self._conexao()
         async with self._escrita_lock:
+            horario = agora_iso()
             await conn.execute(
                 "INSERT INTO trilha(pedido_id, horario, etapa, detalhe) "
                 "VALUES (?, ?, ?, ?)",

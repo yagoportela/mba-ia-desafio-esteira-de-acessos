@@ -1,7 +1,7 @@
 """Cliente MCP do diretório da Nimbus (Streamable HTTP, somente leitura).
 
-O diretório nunca é lido em `dados/diretorio.json`: toda consulta passa pelo
-servidor MCP em `http://localhost:8765/mcp`, que registra cada chamada em
+O diretório nunca é lido diretamente do arquivo local: toda consulta passa
+pelo servidor MCP em `http://localhost:8765/mcp`, que registra cada chamada em
 `var/diretorio-consultas.log`.
 """
 
