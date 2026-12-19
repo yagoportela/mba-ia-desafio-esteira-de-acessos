@@ -18,7 +18,7 @@ from typing import Any
 
 from google.adk.agents.context import Context
 from google.adk.events import RequestInput
-from google.adk.workflow import START, JoinNode, Workflow, node
+from google.adk.workflow import JoinNode, Workflow, node
 from google.genai import types
 from pydantic import BaseModel
 

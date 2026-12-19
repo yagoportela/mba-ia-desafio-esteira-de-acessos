@@ -114,7 +114,9 @@ class RepositorioTrilha:
 
     async def _abrir(self) -> aiosqlite.Connection:
         self.caminho.parent.mkdir(parents=True, exist_ok=True)
-        conn = await aiosqlite.connect(str(self.caminho))
+        # isolation_level=None: cada statement só abre transação quando nós
+        # emitirmos BEGIN/COMMIT explicitamente (usado em aplicar_retomada).
+        conn = await aiosqlite.connect(str(self.caminho), isolation_level=None)
         conn.row_factory = aiosqlite.Row
         await conn.execute("PRAGMA journal_mode=WAL")
         await conn.execute("PRAGMA busy_timeout=5000")
