@@ -370,7 +370,7 @@ Variáveis:
 
 | Variável | Descrição |
 |---|---|
-| `GEMINI_MODEL` | Modelo Gemini usado pelo agente interpretador (ex.: `gemini-2.5-flash`; consulte os limites ativos no AI Studio). |
+| `GEMINI_MODEL` | Modelo Gemini usado pelo agente interpretador (ex.: `gemini-3.5-flash-lite`; consulte os limites ativos no AI Studio). |
 | `GOOGLE_API_KEY` | Chave do Google AI Studio. |
 | `NIMBUS_SISTEMAS_URL` | URL dos sistemas simulados (padrão `http://localhost:8100`). |
 | `NIMBUS_DIRETORIO_URL` | URL MCP do diretório (padrão `http://localhost:8765/mcp`). |
